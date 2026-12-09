@@ -22,7 +22,7 @@ No accounts to sign up for, no third-party servers, **zero npm dependencies**.
 You need **Node.js 22.13 or newer** (it uses the built-in `node:sqlite`; Node prints an "experimental" notice - that's normal).
 
 ```bash
-git clone [https://github.com/SHANTANUISPRO/Duo-Chat.git](https://github.com/SHANTANUISPRO/Duo-Chat.git)
+git clone https://github.com/SHANTANUISPRO/Duo-Chat.git
 cd Duo-Chat
 cp .env.example .env          # then edit .env (see below)
 npm run hash-password         # type a password, paste the printed line into .env  (do it for both people)
@@ -68,7 +68,7 @@ Then in `.env`: `TRUST_PROXY=true` and `PUBLIC_URL=https://chat.example.com`.
 
 ```nginx
 location / {
-    proxy_pass [http://127.0.0.1:3000](http://127.0.0.1:3000);
+    proxy_pass http://127.0.0.1:3000;
     proxy_http_version 1.1;
     proxy_set_header Upgrade $http_upgrade;       # required for WebSockets
     proxy_set_header Connection "upgrade";
