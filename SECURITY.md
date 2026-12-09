@@ -3,9 +3,8 @@
 ## Reporting a vulnerability
 
 Please **do not open a public issue** for security problems.
-Use GitHub's private reporting: **Security → "Report a vulnerability"** on this repository
-(maintainers: enable it under *Settings → Code security → Private vulnerability reporting*).
-Include what you found, how to reproduce it, and the version/commit. You'll get a reply as soon as the maintainer can.
+Use GitHub's private reporting: go to the **Security** tab on this repository (`https://github.com/SHANTANUISPRO/Duo-Chat/security`) and click **Report a vulnerability**.
+Include what you found, how to reproduce it, and the version/commit. You'll get a reply as soon as possible.
 
 ## What the app does to protect you
 
@@ -36,7 +35,7 @@ Include what you found, how to reproduce it, and the version/commit. You'll get 
 
 ## Known limitations
 
-* Not end-to-end encrypted; the server operator can read messages. Data at rest is not encrypted.
-* The UI loads Tailwind/Font Awesome/Cropper/Google Fonts from CDNs without Subresource Integrity, and the CSP therefore allows those hosts plus `'unsafe-inline'`/`'unsafe-eval'`. Self-hosting these assets and tightening the CSP is the recommended hardening step.
-* Rate-limit state is in memory (resets on restart; per-process).
-* The special-event page is served without the app's CSP by design.
+- Not end-to-end encrypted; the server operator can read messages. Data at rest is not encrypted.
+- The UI loads Tailwind/Font Awesome/Cropper/Google Fonts from CDNs without Subresource Integrity, and the CSP therefore allows those hosts plus `'unsafe-inline'`/`'unsafe-eval'`. Self-hosting these assets and tightening the CSP is the recommended hardening step.
+- Rate-limit state is in memory (resets on restart; per-process).
+- The special-event page is served without the app's CSP by design.
