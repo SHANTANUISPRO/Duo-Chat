@@ -3,8 +3,6 @@
 A private, realtime chat **for two people** that you host yourself.
 No accounts to sign up for, no third-party servers, **zero npm dependencies**.
 
-> Replace this paragraph with a sentence about *your* project, and add a screenshot or two
-> (`docs/screenshot.png`) - repos with pictures get far more attention.
 
 ## Features
 
