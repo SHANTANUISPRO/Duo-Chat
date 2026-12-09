@@ -1,0 +1,13 @@
+# docker compose up -d --build
+services:
+  duo-chat:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"          # only reachable from this machine; put a reverse proxy (Caddy/nginx) in front for HTTPS
+    volumes:
+      - ./.env:/app/.env:ro            # your configuration (never baked into the image)
+      - ./data:/app/data               # chat database + last-seen file
+      - ./uploads:/app/static/uploads  # photos, videos, voice notes
+      - ./static/event:/app/static/event:ro
+      - ./events:/app/events:ro

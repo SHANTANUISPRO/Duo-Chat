@@ -1,0 +1,17 @@
+{
+  "name": "duo-chat",
+  "version": "1.0.0",
+  "description": "A private, realtime chat for two people: messages, reactions, voice notes, photos & videos, a shared drawing board, notes. Self-hosted, zero dependencies.",
+  "main": "server.js",
+  "license": "MIT",
+  "private": false,
+  "keywords": ["chat", "websocket", "self-hosted", "realtime", "couples", "private-messaging", "sqlite", "nodejs"],
+  "scripts": {
+    "start": "node server.js",
+    "hash-password": "node tools/hash-password.js",
+    "test": "node --test --test-concurrency=1 test/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

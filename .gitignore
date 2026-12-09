@@ -1,0 +1,34 @@
+# --- secrets & personal data: NEVER commit these ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- runtime data (your chat, photos, who-was-online) ---
+chat.db
+chat.db-shm
+chat.db-wal
+*.db
+*.sqlite
+presence.json
+presence.json.tmp
+data/
+static/uploads/*
+!static/uploads/.gitkeep
+
+# --- your personal event page and its assets ---
+events/*
+!events/README.md
+!events/example-event.html
+static/event/*
+!static/event/.gitkeep
+
+# --- misc ---
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
